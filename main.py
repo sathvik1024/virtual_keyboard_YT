@@ -6,7 +6,7 @@ import cv2
 import time
 
 typed_text = ""
-selected_platform = "Google"
+selected_platform = "YouTube"
 last_keypress_time = 0
 
 buttons = create_keyboard_buttons()
